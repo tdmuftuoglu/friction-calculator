@@ -1,0 +1,1 @@
+web: gunicorn friction_factor_dashboard:server
